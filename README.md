@@ -5,7 +5,19 @@ ISTIC, University of Carthage, Tunisia
 
 Interested in **embedded systems**, **systems programming** and **security**.
 
-`C` · `Python` · `TypeScript` · `Java` · `SQL` · `Git`
+## Embedded
+
+![C](https://skillicons.dev/icons?i=c)
+
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white) ![ARM Cortex-M](https://img.shields.io/badge/ARM_Cortex--M-0091BD?style=for-the-badge&logo=arm&logoColor=white) ![libopencm3](https://img.shields.io/badge/libopencm3-444444?style=for-the-badge) ![ST-Link](https://img.shields.io/badge/ST--Link-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+
+## Software
+
+![TypeScript, Python, Java, Next.js, Angular, Spring, FastAPI](https://skillicons.dev/icons?i=ts,py,java,nextjs,angular,spring,fastapi)
+
+## Data and tools
+
+![PostgreSQL, Redis, Linux, Git](https://skillicons.dev/icons?i=postgres,redis,linux,git)
 
 ## Selected projects
 
